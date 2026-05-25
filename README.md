@@ -17,3 +17,4 @@ Use proper folder structure for content.
 - Add two hyperlinks to navigate in the same page.
 - Create a form for user registration (First name, Last name, Date of Birth, Address, Phone, Email Address and a button to submit and reset) in registration.html
 
+[Link to page](https://stefankarlsson1230.github.io/LEXICON-Fullstack-React-Javascript-Assignment-1/)
